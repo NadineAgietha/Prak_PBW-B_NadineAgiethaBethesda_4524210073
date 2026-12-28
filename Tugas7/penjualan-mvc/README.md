@@ -57,6 +57,10 @@ Database dibuat dengan satu table, yaitu table produk yang berisi lima data prod
 - updated_at: Mencatat waktu terakhir data diperbarui.
 
 Hasil Database
+#### Table Produk
+<img src="image/table_data.png" width="600"><br>
+#### Data Produk
+<img src="image/data_produk.png" width="600"><br>
 
 ## 2. Buatkan database untuk menampung hasil inputan dari program di atas
 ## 3. Sertakan screenshot hasil tugas tersebut
