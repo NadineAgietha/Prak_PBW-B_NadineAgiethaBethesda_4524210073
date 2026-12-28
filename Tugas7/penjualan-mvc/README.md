@@ -47,5 +47,16 @@ FAKULTAS TEKNIK UNIVERSITAS PANCASILA <br>
 ---
 
 ## 1. Buatkan kode dan hasil tampilan/output dari MVC di atas sesuai alur folder
+Database dibuat dengan satu table, yaitu table produk yang berisi lima data produk dan 6 kolom, yaitu id, nama_produk, harga, stok, created_at, dan updated_at.
+#### Keterangan:
+- id: Identitas unik setiap produk.
+- nama_produk: Menyimpan nama produk.
+- harga: Menyimpan harga produk.
+- stok: Menyimpan jumlah persediaan produk.
+- created_at: Mencatat waktu pertama kali data dibuat.
+- updated_at: Mencatat waktu terakhir data diperbarui.
+
+Hasil Database
+
 ## 2. Buatkan database untuk menampung hasil inputan dari program di atas
 ## 3. Sertakan screenshot hasil tugas tersebut
