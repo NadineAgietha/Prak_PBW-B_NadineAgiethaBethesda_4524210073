@@ -46,10 +46,7 @@ FAKULTAS TEKNIK UNIVERSITAS PANCASILA <br>
 
 ---
 
-## 1. Buatkan kode dan hasil tampilan/output dari MVC di atas sesuai alur folder
-
-
-## 2. Buatkan database untuk menampung hasil inputan dari program di atas
+## Buatkan database untuk menampung hasil inputan dari program di atas
 Database dibuat dengan satu table, yaitu table produk yang berisi lima data produk dan 6 kolom, yaitu id, nama_produk, harga, stok, created_at, dan updated_at.
 #### Keterangan:
 - id: Identitas unik setiap produk.
@@ -60,24 +57,30 @@ Database dibuat dengan satu table, yaitu table produk yang berisi lima data prod
 - updated_at: Mencatat waktu terakhir data diperbarui.
 
 Hasil Database
-#### Table Produk
-<img src="image/table_data.png" width="600"><br>
-#### Data Produk
-<img src="image/data_produk.png" width="600"><br>
+### Table Produk
+<img src="image/table_data.png" width="500"><br>
 
-## 3. Sertakan screenshot hasil tugas tersebut
-Daftar Produk
-<img src="image/daftar_produk.png" width="600"><br>
+### Data Produk
+<img src="image/data_produk.png" width="400"><br>
 
-Tambah Produk
-<img src="image/tambah_produk.png" width="600"><br>
+## Sertakan screenshot hasil tugas tersebut
+### Daftar Produk
 
-Berhasil Tambah Produk
-<img src="image/berhasil_tambah_produk.png" width="600"><br>
+<img src="image/daftar_produk.png" width="400"><br>
 
-Edit Produk
-<img src="image/edit_produk.png" width="600"><br>
+### Tambah Produk
 
-Berhasil Edit Produk
-<img src="image/berhasil_edit.png" width="600"><br>
+<img src="image/tambah_produk.png" width="300"><br>
+
+### Berhasil Tambah Produk
+
+<img src="image/berhasil_tambah_produk.png" width="400"><br>
+
+### Edit Produk
+
+<img src="image/edit_produk.png" width="300"><br>
+
+### Berhasil Edit Produk
+
+<img src="image/berhasil_edit.png" width="400"><br>
 
